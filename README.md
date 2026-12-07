@@ -1,34 +1,18 @@
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=22C55E&center=true&vCenter=true&width=620&lines=Hi%2C+I'm+Dali+%F0%9F%91%8B;Breaking+AI+systems+to+make+them+safer;Running+LLMs+on+my+own+hardware;Building+agents+that+don't+need+the+cloud" alt="Typing intro" />
-</p>
+# Dali
 
-<p align="center">
-  <img src="https://img.shields.io/badge/AI_Security-0D1117?style=for-the-badge&logo=hackthebox&logoColor=22C55E" alt="AI Security" />
-  <img src="https://img.shields.io/badge/Local_AI-0D1117?style=for-the-badge&logo=ollama&logoColor=22C55E" alt="Local AI" />
-  <img src="https://img.shields.io/badge/Full--Stack-0D1117?style=for-the-badge&logo=react&logoColor=22C55E" alt="Full-Stack" />
-  <img src="https://img.shields.io/badge/iOS-0D1117?style=for-the-badge&logo=apple&logoColor=22C55E" alt="iOS" />
-</p>
+**Software Engineering Student · AI Security · Local AI Engineering**
 
-```console
-$ whoami
-dali: final-year software engineering student
+Final-year software engineering student focused on **AI security** and **AI engineering**: how these systems hold up under adversarial pressure, and how to build useful things with them. I work mostly with **local AI**, running models on my own hardware and building agentic workflows around them instead of relying on hosted APIs. I also build full-stack web applications and native iOS apps.
 
-$ cat interests.txt
-AI security      → how these systems hold up under pressure
-AI engineering   → building useful things with them
-local AI         → models on my own hardware, agentic workflows, no hosted APIs
-also             → full-stack web · native iOS
-```
-
-## 📌 Featured projects
+## Featured projects
 
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h3><a href="https://github.com/Corv0id/artil">🛡️ artil</a></h3>
+      <h3><a href="https://github.com/Corv0id/artil">artil</a></h3>
       <p>Agent Red-team &amp; Threat Intelligence Lab. A reproducible lab for measuring <b>prompt-injection attacks and defenses</b> on tool-using LLM agents running on local models.</p>
       <p>Sandboxed in rootless Podman, with deterministic canary ground truth instead of an LLM judge.</p>
-      <p><i>🚧 Early development</i></p>
+      <p><i>Status: early development</i></p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
         <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
@@ -36,7 +20,7 @@ also             → full-stack web · native iOS
       </p>
     </td>
     <td width="33%" valign="top">
-      <h3><a href="https://github.com/Corv0id/SecureDataLake">🔐 SecureDataLake</a></h3>
+      <h3><a href="https://github.com/Corv0id/SecureDataLake">SecureDataLake</a></h3>
       <p>Big Data <b>security &amp; governance</b> platform: PII discovery with Presidio, Ranger policies enforced in Trino, Solr audit logs, Atlas lineage.</p>
       <p>Isolation Forest anomaly detection on access patterns.</p>
       <p>
@@ -46,7 +30,7 @@ also             → full-stack web · native iOS
       </p>
     </td>
     <td width="33%" valign="top">
-      <h3><a href="https://github.com/Corv0id/mastere-platform">🎓 Mastère Platform</a></h3>
+      <h3><a href="https://github.com/Corv0id/mastere-platform">Mastère Platform</a></h3>
       <p>Master's admissions platform for candidates, coordinators and admins, with a <b>local RAG assistant</b> that answers from the official PDFs and cites the exact document and page.</p>
       <p>pgvector retrieval, OCR fallback for Arabic, no cloud AI API.</p>
       <p>
@@ -59,7 +43,7 @@ also             → full-stack web · native iOS
   </tr>
 </table>
 
-## 🛠️ Tech stack
+## Tech stack
 
 <table>
   <tr>
