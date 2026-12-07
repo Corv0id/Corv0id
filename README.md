@@ -2,6 +2,10 @@
 
 **Software Engineering Student · AI Security · Local AI Engineering**
 
+**Seeking an internship** in AI Security, AI Engineering, Full-Stack or iOS development · On-site or remote
+
+<a href="https://www.linkedin.com/in/mohamed-ali-adouni-a5685b256"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+
 Final-year software engineering student focused on **AI security** and **AI engineering**: how these systems hold up under adversarial pressure, and how to build useful things with them. I work mostly with **local AI**, running models on my own hardware and building agentic workflows around them instead of relying on hosted APIs. I also build full-stack web applications and native iOS apps.
 
 ## Featured projects
@@ -10,8 +14,12 @@ Final-year software engineering student focused on **AI security** and **AI engi
   <tr>
     <td width="33%" valign="top">
       <h3><a href="https://github.com/Corv0id/artil">artil</a></h3>
-      <p>Agent Red-team &amp; Threat Intelligence Lab. A reproducible lab for measuring <b>prompt-injection attacks and defenses</b> on tool-using LLM agents running on local models.</p>
-      <p>Sandboxed in rootless Podman, with deterministic canary ground truth instead of an LLM judge.</p>
+      <p>Agent Red-team &amp; Threat Intelligence Lab for measuring <b>prompt-injection attacks and defenses</b> on tool-using LLM agents.</p>
+      <ul>
+        <li>Designed an isolated test harness: rootless Podman, no network by default, read-only filesystem</li>
+        <li>Scores attacks with deterministic canaries instead of an LLM judge, for reproducible results</li>
+        <li>Runs fully on local models via Ollama</li>
+      </ul>
       <p><i>Status: early development</i></p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
@@ -21,8 +29,13 @@ Final-year software engineering student focused on **AI security** and **AI engi
     </td>
     <td width="33%" valign="top">
       <h3><a href="https://github.com/Corv0id/SecureDataLake">SecureDataLake</a></h3>
-      <p>Big Data <b>security &amp; governance</b> platform: PII discovery with Presidio, Ranger policies enforced in Trino, Solr audit logs, Atlas lineage.</p>
-      <p>Isolation Forest anomaly detection on access patterns.</p>
+      <p>Big Data <b>security &amp; governance</b> platform.</p>
+      <ul>
+        <li>Automated PII discovery with Microsoft Presidio</li>
+        <li>Enforced access policies in Trino with Apache Ranger, with audit logs in Solr</li>
+        <li>Tracked data lineage with Apache Atlas</li>
+        <li>Added Isolation Forest anomaly detection</li>
+      </ul>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
         <img src="https://img.shields.io/badge/Trino-DD00A1?style=flat-square&logo=trino&logoColor=white" alt="Trino" />
@@ -32,8 +45,12 @@ Final-year software engineering student focused on **AI security** and **AI engi
     </td>
     <td width="33%" valign="top">
       <h3><a href="https://github.com/Corv0id/mastere-platform">Mastère Platform</a></h3>
-      <p>Master's admissions platform for candidates, coordinators and admins, with a <b>local RAG assistant</b> that answers from the official PDFs and cites the exact document and page.</p>
-      <p>pgvector retrieval, OCR fallback for Arabic, no cloud AI API.</p>
+      <p>Full-stack master's admissions platform for candidates, coordinators and admins.</p>
+      <ul>
+        <li>Built a <b>local RAG assistant</b> that answers from official PDFs and cites the exact document and page</li>
+        <li>Handled Arabic PDFs with an OCR fallback (Tesseract)</li>
+        <li>Real-time notifications over WebSockets (Django Channels)</li>
+      </ul>
       <p>
         <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" />
         <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
