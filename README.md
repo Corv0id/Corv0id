@@ -5,6 +5,7 @@
 **Seeking an internship** in AI Security, AI Engineering, Full-Stack or iOS development · On-site or remote
 
 <a href="https://www.linkedin.com/in/mohamed-ali-adouni-a5685b256"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.com/Corv0id/Corv0id/blob/main/cv/Mohamed-Ali-Adouni-CV.pdf"><img src="https://img.shields.io/badge/CV-PDF-22C55E?style=for-the-badge&logo=readdotcv&logoColor=white" alt="CV" /></a>
 
 Final-year software engineering student focused on **AI security** and **AI engineering**: how these systems hold up under adversarial pressure, and how to build useful things with them. I work mostly with **local AI**, running models on my own hardware and building agentic workflows around them instead of relying on hosted APIs. I also build full-stack web applications and native iOS apps.
 
