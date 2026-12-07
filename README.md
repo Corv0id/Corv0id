@@ -12,7 +12,7 @@ Final-year software engineering student focused on **AI security** and **AI engi
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/Corv0id/artil">artil</a></h3>
       <p>Agent Red-team &amp; Threat Intelligence Lab for measuring <b>prompt-injection attacks and defenses</b> on tool-using LLM agents.</p>
       <ul>
@@ -27,7 +27,7 @@ Final-year software engineering student focused on **AI security** and **AI engi
         <img src="https://img.shields.io/badge/Podman-892CA0?style=flat-square&logo=podman&logoColor=white" alt="Podman" />
       </p>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/Corv0id/SecureDataLake">SecureDataLake</a></h3>
       <p>Big Data <b>security &amp; governance</b> platform.</p>
       <ul>
@@ -44,7 +44,9 @@ Final-year software engineering student focused on **AI security** and **AI engi
         <img src="https://img.shields.io/badge/Apache_Atlas-13B9D5?style=flat-square&logo=apache&logoColor=white" alt="Apache Atlas" />
       </p>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/Corv0id/mastere-platform">Mastère Platform</a></h3>
       <p>Full-stack master's admissions platform for candidates, coordinators and admins.</p>
       <ul>
@@ -57,6 +59,22 @@ Final-year software engineering student focused on **AI security** and **AI engi
         <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
         <img src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector" />
         <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Corv0id/DaySync">DaySync</a></h3>
+      <p>Native <b>iOS app</b> that brings task planning, sleep tracking, a focus timer and weekly insights together in one offline app.</p>
+      <ul>
+        <li>Built with SwiftUI and SwiftData, no third-party dependencies</li>
+        <li>Business logic in a separate Swift package, covered by 108 tests, plus XCUITest UI tests</li>
+        <li>Fully on-device: no account or backend, optional Apple Health sleep import</li>
+        <li>Accessible: VoiceOver labels and very large text layouts</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift" />
+        <img src="https://img.shields.io/badge/SwiftUI-0D96F6?style=flat-square&logo=swift&logoColor=white" alt="SwiftUI" />
+        <img src="https://img.shields.io/badge/SwiftData-0D96F6?style=flat-square&logo=apple&logoColor=white" alt="SwiftData" />
+        <img src="https://img.shields.io/badge/HealthKit-FF2D55?style=flat-square&logo=apple&logoColor=white" alt="HealthKit" />
       </p>
     </td>
   </tr>
