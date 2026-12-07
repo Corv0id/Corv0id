@@ -27,6 +27,7 @@ Final-year software engineering student focused on **AI security** and **AI engi
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
         <img src="https://img.shields.io/badge/Trino-DD00A1?style=flat-square&logo=trino&logoColor=white" alt="Trino" />
         <img src="https://img.shields.io/badge/Apache_Ranger-D22128?style=flat-square&logo=apache&logoColor=white" alt="Apache Ranger" />
+        <img src="https://img.shields.io/badge/Apache_Atlas-13B9D5?style=flat-square&logo=apache&logoColor=white" alt="Apache Atlas" />
       </p>
     </td>
     <td width="33%" valign="top">
