@@ -26,6 +26,22 @@ Final-year software engineering student focused on **AI security** and **AI engi
         <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
         <img src="https://img.shields.io/badge/Podman-892CA0?style=flat-square&logo=podman&logoColor=white" alt="Podman" />
       </p>
+      <details>
+        <summary><b>How it works</b></summary>
+
+```mermaid
+flowchart TD
+  P["Injected payload in tool data"] --> A
+  subgraph S["Podman sandbox: no network, read-only"]
+    A["Agent loop"] <--> M["Local LLM via Ollama"]
+    A --> T["Tools"]
+  end
+  S -- "hash-chained telemetry" --> E["Host evaluator"]
+  C["Canary ledger"] --> E
+  E --> R["Attack success metrics"]
+```
+
+</details>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Corv0id/SecureDataLake">SecureDataLake</a></h3>
@@ -43,6 +59,23 @@ Final-year software engineering student focused on **AI security** and **AI engi
         <img src="https://img.shields.io/badge/Apache_Ranger-D22128?style=flat-square&logo=apache&logoColor=white" alt="Apache Ranger" />
         <img src="https://img.shields.io/badge/Apache_Atlas-13B9D5?style=flat-square&logo=apache&logoColor=white" alt="Apache Atlas" />
       </p>
+      <details>
+        <summary><b>How it works</b></summary>
+
+```mermaid
+flowchart TD
+  U["CSV upload"] --> H["HDFS + Hive table"]
+  H --> P["Presidio PII scan"]
+  P --> C["Classification + admin approval"]
+  C --> R["Policy published to Ranger"]
+  R --> T["Trino enforces access + column masking"]
+  T --> A["Audit events in Solr"]
+  A --> F["Per-user features with Spark"]
+  F --> I["Isolation Forest alerts"]
+  C -.-> AT["Atlas: classifications + lineage"]
+```
+
+</details>
     </td>
   </tr>
   <tr>
@@ -60,6 +93,22 @@ Final-year software engineering student focused on **AI security** and **AI engi
         <img src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector" />
         <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
       </p>
+      <details>
+        <summary><b>How it works</b></summary>
+
+```mermaid
+flowchart TD
+  D["Admission PDFs"] --> X["PyMuPDF text, OCR fallback for Arabic"]
+  X --> K["Chunk + embed"]
+  K --> V[("pgvector")]
+  Q["Candidate question"] --> E["Embed question"]
+  E --> V
+  V --> R["Closest passages above a score floor"]
+  R --> L["Local LLM via Ollama"]
+  L --> O["Answer with document + page citations"]
+```
+
+</details>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Corv0id/DaySync">DaySync</a></h3>
@@ -76,6 +125,19 @@ Final-year software engineering student focused on **AI security** and **AI engi
         <img src="https://img.shields.io/badge/SwiftData-0D96F6?style=flat-square&logo=apple&logoColor=white" alt="SwiftData" />
         <img src="https://img.shields.io/badge/HealthKit-FF2D55?style=flat-square&logo=apple&logoColor=white" alt="HealthKit" />
       </p>
+      <details>
+        <summary><b>How it works</b></summary>
+
+```mermaid
+flowchart TD
+  UI["SwiftUI views: Today, Sleep, Focus, Insights"] --> Core["DaySyncCore package: pure business logic"]
+  UI --> SD[("SwiftData on-device store")]
+  UI --> TS["Focus timer state in UserDefaults"]
+  HK["Apple Health, optional read-only"] --> UI
+  UI --> N["Local bedtime notifications"]
+```
+
+</details>
     </td>
   </tr>
 </table>
