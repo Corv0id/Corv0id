@@ -140,6 +140,35 @@ flowchart TD
 </details>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/Corv0id/local-llm-benchmarks">local-llm-benchmarks</a></h3>
+      <p>Reproducible <b>local LLM inference benchmarks</b> on Apple Silicon with MLX, measuring how context length affects speed and memory for Qwen3-8B (4-bit) on an M5 Pro.</p>
+      <ul>
+        <li>Measured prefill speed, decode speed and peak memory at roughly 50, 7K and 14K prompt tokens</li>
+        <li>Generation slowed from about 49 to about 41 tok/s and peak memory grew from 6.3 to 7.3 GB between 7K and 14K tokens</li>
+        <li>Controlled setup: temperature 0, fixed seed, repeated runs, locked dependencies with uv, limitations documented</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/MLX-000000?style=flat-square&logo=apple&logoColor=white" alt="MLX" />
+        <img src="https://img.shields.io/badge/Qwen3--8B-615CED?style=flat-square" alt="Qwen3-8B" />
+        <img src="https://img.shields.io/badge/Apple_Silicon-000000?style=flat-square&logo=apple&logoColor=white" alt="Apple Silicon" />
+      </p>
+      <details>
+        <summary><b>Key results</b></summary>
+
+| Workload | Prompt tokens | Prompt processing | Generation | Peak memory |
+| --- | ---: | ---: | ---: | ---: |
+| Short coding task | 51 | 315 to 379 tok/s | 60.7 tok/s | 4.8 GB |
+| Synthetic context | 7,013 | 1,682 to 1,731 tok/s | 49.0 tok/s | 6.3 GB |
+| Synthetic context | 14,013 | 1,549 tok/s | 40.6 tok/s | 7.3 GB |
+
+Each workload was run twice. Peak memory is the total reported by MLX-LM, not a direct KV-cache measurement.
+
+</details>
+    </td>
+  </tr>
 </table>
 
 ## Tech stack
