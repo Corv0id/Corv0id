@@ -142,7 +142,38 @@ flowchart TD
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Corv0id/offside-assistant">Offside Assistant</a></h3>
+      <p>Semi-automated <b>offside decision tool</b> that rules offside, onside or "too close to call" from a single broadcast frame.</p>
+      <ul>
+        <li>Calibrates the broadcast camera with PnLCalib and maps the pitch to metres with a RANSAC homography</li>
+        <li>Detects players and ball with YOLO11m, splits teams by shirt colour and applies Law 11 in metres</li>
+        <li>Reports an error band from 200 Monte Carlo replays, so tight calls come back as "too close to call"</li>
+        <li>Switching calibration models raised usable automatic calibrations from 1 of 6 to 4 of 6 test frames</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
+        <img src="https://img.shields.io/badge/YOLO11-111F68?style=flat-square" alt="YOLO11" />
+        <img src="https://img.shields.io/badge/Gradio-F97316?style=flat-square&logo=gradio&logoColor=white" alt="Gradio" />
+      </p>
+      <details>
+        <summary><b>How it works</b></summary>
+
+```mermaid
+flowchart TD
+  K["Kick frame + receiver, chosen by a human"] --> L["Pitch landmarks via PnLCalib, editable"]
+  L --> H["Homography: image to metres"]
+  H --> D["Players and ball via YOLO11m"]
+  D --> T["Teams by shirt colour"]
+  T --> O["Law 11 offside rules in metres"]
+  O --> U["Monte Carlo uncertainty band"]
+  U --> V["Offside / onside / too close to call"]
+```
+
+</details>
+    </td>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/Corv0id/local-llm-benchmarks">local-llm-benchmarks</a></h3>
       <p>Reproducible <b>local LLM inference benchmarks</b> on Apple Silicon with MLX, measuring how context length affects speed and memory for Qwen3-8B (4-bit) on an M5 Pro.</p>
       <ul>
