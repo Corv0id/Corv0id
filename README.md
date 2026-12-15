@@ -175,28 +175,44 @@ flowchart TD
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Corv0id/local-llm-benchmarks">local-llm-benchmarks</a></h3>
-      <p>Reproducible <b>local LLM inference benchmarks</b> on Apple Silicon with MLX, measuring how context length affects speed and memory for Qwen3-8B (4-bit) on an M5 Pro.</p>
+      <p>Reproducible <b>local LLM inference benchmarks</b> on an M5 Pro (48 GB): serving setups, speculative decoding, coding-agent quality and memory trade-offs for local models.</p>
       <ul>
-        <li>Measured prefill speed, decode speed and peak memory at roughly 50, 7K and 14K prompt tokens</li>
-        <li>Generation slowed from about 49 to about 41 tok/s and peak memory grew from 6.3 to 7.3 GB between 7K and 14K tokens</li>
-        <li>Controlled setup: temperature 0, fixed seed, repeated runs, locked dependencies with uv, limitations documented</li>
+        <li>Compared two ways to serve <b>Qwen4-35B-A3B</b>: MLX + built-in MTP head vs GGUF + DFlash2 draft model. Same quality, <b>1.4–1.9× faster</b> with DFlash2</li>
+        <li>Evaluated both on a 19-task coding-agent suite and the full <b>Aider Polyglot</b> benchmark (225 exercises, ~62% pass@2)</li>
+        <li>Measured MoE expert offload to SSD: 3–4× slower decode while memory only dropped from 27 to 17 GB, which debunks "runs in 6–8 GB" claims</li>
+        <li>Earlier study: how context length affects speed and peak memory for Qwen3-8B (4-bit) with MLX</li>
       </ul>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
         <img src="https://img.shields.io/badge/MLX-000000?style=flat-square&logo=apple&logoColor=white" alt="MLX" />
-        <img src="https://img.shields.io/badge/Qwen3--8B-615CED?style=flat-square" alt="Qwen3-8B" />
+        <img src="https://img.shields.io/badge/oMLX-000000?style=flat-square" alt="oMLX" />
+        <img src="https://img.shields.io/badge/GGUF-6E56CF?style=flat-square" alt="GGUF" />
+        <img src="https://img.shields.io/badge/Qwen4--35B--A3B_MoE-615CED?style=flat-square" alt="Qwen4-35B-A3B MoE" />
+        <img src="https://img.shields.io/badge/Speculative_decoding-0F766E?style=flat-square" alt="Speculative decoding" />
+        <img src="https://img.shields.io/badge/Aider_Polyglot-14B8A6?style=flat-square" alt="Aider Polyglot" />
         <img src="https://img.shields.io/badge/Apple_Silicon-000000?style=flat-square&logo=apple&logoColor=white" alt="Apple Silicon" />
       </p>
       <details>
         <summary><b>Key results</b></summary>
 
-| Workload | Prompt tokens | Prompt processing | Generation | Peak memory |
-| --- | ---: | ---: | ---: | ---: |
-| Short coding task | 51 | 315 to 379 tok/s | 60.7 tok/s | 4.8 GB |
-| Synthetic context | 7,013 | 1,682 to 1,731 tok/s | 49.0 tok/s | 6.3 GB |
-| Synthetic context | 14,013 | 1,549 tok/s | 40.6 tok/s | 7.3 GB |
+**Qwen4-35B-A3B: MLX + MTP vs GGUF + DFlash2**
 
-Each workload was run twice. Peak memory is the total reported by MLX-LM, not a direct KV-cache measurement.
+| | MLX + MTP | GGUF + DFlash2 |
+| --- | ---: | ---: |
+| Decode on code, 1K / 50K context | 88 / 77 tok/s | 124 / 107 tok/s |
+| Coding-agent suite (19 tasks) | 57/57, 202 s | 57/57, 104 s |
+| Aider Polyglot pass@2 | 61.8% | 62.2% |
+| Polyglot full run | 9 h 36 min | 6 h 15 min |
+
+**MoE expert offload (MLX build)**
+
+| Experts in memory | Footprint | Decode, 1K / 16K |
+| --- | ---: | ---: |
+| 100% | 27 GB | 90 / 82 tok/s |
+| 25% | 20 GB | 29 / 31 tok/s |
+| 10% | 17 GB | 22 / 22 tok/s |
+
+The two serving setups differ in both weights/runtime and drafting method, so this is a setup-vs-setup result.
 
 </details>
     </td>
@@ -212,6 +228,10 @@ Each workload was run twice. Peak memory is the total reported by MLX-LM, not a 
       <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
       <img src="https://img.shields.io/badge/MLX-000000?style=flat-square&logo=apple&logoColor=white" alt="MLX" />
       <img src="https://img.shields.io/badge/llama.cpp-000000?style=flat-square" alt="llama.cpp" />
+      <img src="https://img.shields.io/badge/oMLX-000000?style=flat-square" alt="oMLX" />
+      <img src="https://img.shields.io/badge/GGUF-6E56CF?style=flat-square" alt="GGUF" />
+      <img src="https://img.shields.io/badge/Speculative_decoding-0F766E?style=flat-square" alt="Speculative decoding" />
+      <img src="https://img.shields.io/badge/Aider_Polyglot_evals-14B8A6?style=flat-square" alt="Aider Polyglot evals" />
       <img src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector" />
     </td>
   </tr>
